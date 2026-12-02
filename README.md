@@ -15,7 +15,7 @@ npm ci
 npm run dev
 ```
 
-Открыть http://localhost:5175/organic_compounds/grid. Docker и бэкенд для ЛР5 не нужны. `npm run build` проверяет TypeScript и собирает dist; `npm run preview` показывает сборку на порту 4175.
+Открыть http://localhost:5175/#/organic_compounds/grid. Docker и бэкенд для ЛР5 не нужны. `npm run build` проверяет TypeScript и собирает dist; `npm run preview` показывает сборку на порту 4175.
 
 ## Четыре страницы итогового приложения
 
@@ -62,3 +62,5 @@ useState: фильтр App, ввод CarbonFilter, описание FeedPage, п
 ## Источник требований
 
 https://github.com/iu5git/Web — задание 2026, раздел ЛР5. В работе доступны именно две гостевые страницы и два недоступных пункта меню; остальные страницы описаны для итоговой системы.
+
+[Актуализированные диаграммы StarUML и Draw.io](https://github.com/DanilkaPotapov/organic-compounds-frontend/tree/lab6-organic-compounds/design)
