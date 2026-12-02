@@ -2,15 +2,36 @@ import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import Button from "react-bootstrap/Button";
 import {
-  getOrganicCompound,
-  nextOrganicCompound,
-} from "../data/organicCompounds";
+  useOrganic,
+  useOrganicDispatch,
+  readOrganicFeed,
+  likeOrganicCompound,
+  removeOrganicCompound,
+} from "../state/organicCompounds";
 import CompoundVideo from "../components/CompoundVideo";
 import Icon from "../components/Icon";
 export default function FeedPage() {
   const { id } = useParams();
   const navigate = useNavigate();
-  const compound = getOrganicCompound(id);
+  const { user, feed: compound, pending } = useOrganic((s) => s);
+  const dispatch = useOrganicDispatch();
+  useEffect(() => {
+    void dispatch(readOrganicFeed({ id, guest: !user }));
+  }, [id, user, dispatch]);
+  async function advance() {
+    if (!compound) return;
+    const r = await dispatch(
+      readOrganicFeed({ id: String(compound.id), next: true, guest: !user }),
+    );
+    if (readOrganicFeed.fulfilled.match(r))
+      navigate("/organic_compounds/feed/" + r.payload.item.id);
+  }
+  async function remove() {
+    if (!compound || !window.confirm("Удалить свою карточку?")) return;
+    const r = await dispatch(removeOrganicCompound(compound.id));
+    if (removeOrganicCompound.fulfilled.match(r))
+      navigate("/organic_compounds/grid");
+  }
   const [expanded, setExpanded] = useState(false);
   useEffect(() => {
     setExpanded(false);
@@ -18,7 +39,7 @@ export default function FeedPage() {
   if (!compound)
     return (
       <main className="empty-state">
-        <h1>Соединение не найдено</h1>
+        <h1>{pending ? "Загрузка…" : "Соединение не найдено"}</h1>
         <Link to="/organic_compounds/grid">Открыть плитку</Link>
       </main>
     );
@@ -31,26 +52,37 @@ export default function FeedPage() {
       />
       <div className="feed-shade" />
       <div className="feed-side">
-        <span
+        <button
+          disabled={!user || !!pending}
+          aria-pressed={!!compound.isLiked}
+          onClick={() =>
+            dispatch(
+              likeOrganicCompound({
+                id: compound.id,
+                value: compound.isLiked ? 0 : 1,
+              }),
+            )
+          }
           className="feed-likes"
           aria-label={`${compound.likeCount} лайков`}
         >
           <Icon name="heart" />
           <strong>{compound.likeCount}</strong>
-        </span>
+        </button>
         <Button
           type="button"
           className="next-button"
           aria-label="Следующее соединение"
-          onClick={() =>
-            navigate(
-              `/organic_compounds/feed/${nextOrganicCompound(compound.id).id}`,
-            )
-          }
+          onClick={advance}
         >
           <Icon name="next" />
         </Button>
         <span>Следующее</span>
+        {user && !!compound.isOwner && (
+          <button className="remove-compound" onClick={remove}>
+            Удалить
+          </button>
+        )}
       </div>
       <section className="feed-copy">
         <span className="feed-family">{compound.family}</span>

@@ -1,18 +1,25 @@
 import type { OrganicCompound } from "../types/organicCompound";
 import CarbonFilter from "../components/CarbonFilter";
 import CompoundCard from "../components/CompoundCard";
+import {
+  removeOrganicCompound,
+  useOrganic,
+  useOrganicDispatch,
+} from "../state/organicCompounds";
 interface Props {
   compounds: OrganicCompound[];
-  total: number;
+
   carbonCount: string;
   onFilter: (value: string) => void;
 }
 export default function GridPage({
   compounds,
-  total,
+
   carbonCount,
   onFilter,
 }: Props) {
+  const user = useOrganic((s) => s.user),
+    dispatch = useOrganicDispatch();
   return (
     <main className="grid-page">
       <div className="page-title">
@@ -26,13 +33,25 @@ export default function GridPage({
         </div>
         <span className="result-count" aria-live="polite">
           {compounds.length}
-          <small> / {total}</small>
         </span>
       </div>
-      <CarbonFilter value={carbonCount} onApply={onFilter} />
+      <CarbonFilter key={carbonCount} value={carbonCount} onApply={onFilter} />
       <section className="compound-grid" aria-label="Органические соединения">
         {compounds.map((compound) => (
-          <CompoundCard key={compound.id} compound={compound} />
+          <div key={compound.id}>
+            <CompoundCard compound={compound} />
+            {user && !!compound.isOwner && (
+              <button
+                className="card-remove"
+                onClick={() => {
+                  if (window.confirm("Удалить свою карточку?"))
+                    void dispatch(removeOrganicCompound(compound.id));
+                }}
+              >
+                Удалить
+              </button>
+            )}
+          </div>
         ))}
       </section>
       {compounds.length === 0 && (

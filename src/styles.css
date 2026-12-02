@@ -645,3 +645,18 @@ svg {
 .carbon-filter {
   margin-bottom: 12px;
 }
+.lab-form {padding:24px 20px 100px;color:#0f2432}
+.lab-form h1 {background:#0e202e;color:white;font-size:1.75rem;padding:16px;margin:0 0 18px}
+.lab-form fieldset{background:white;border:1px solid #cbdce2;border-radius:12px;padding:18px}
+.lab-form h2 {font-size:1.16rem;font-weight:700}
+.lab-form label {display:block;font-weight:600;margin:12px 0}
+.lab-form input,.lab-form textarea {display:block;width:100%;margin-top:5px;border:1px solid #aebfc6;border-radius:6px;padding:8px;font-weight:400}
+.lab-form button,.remove-compound {border:0;border-radius:5px;background:#ffcf37;color:#152733;padding:8px 14px;font-weight:700}
+.lab-form button.secondary {background:#e5ecee;margin-left:6px}
+.draft-img {display:block;max-height:100px;max-width:100%}
+.lab-notice {background:#fff1cf;color:#322813;padding:10px;position:relative;z-index:6}
+.lab-wait {position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:12px;background:#ffffffd9;z-index:50}
+.offline-label {position:fixed;bottom:80px;left:50%;transform:translateX(-50%);z-index:5;background:#182c38;color:#fff;padding:3px 12px;border-radius:14px;font-size:.8rem;pointer-events:none}
+button.feed-likes {background:transparent;color:white;border:0}
+button.feed-likes[aria-pressed=true] {color:#ffd141}
+.card-remove{background:#ffcf37;border:0;border-radius:4px;padding:.3rem .8rem;font-weight:650;margin:.35rem 0}

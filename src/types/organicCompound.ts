@@ -9,4 +9,6 @@ export interface OrganicCompound {
   likeCount: number;
   displayFormula: string;
   family: string;
+  isOwner?: 0 | 1;
+  isLiked?: 0 | 1;
 }
