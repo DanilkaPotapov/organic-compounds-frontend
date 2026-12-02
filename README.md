@@ -20,3 +20,5 @@
 Vite проксирует /api в NestJS и /s3 в MinIO. Снимок OpenAPI получен из /api-json. Команда `npm run generate:api` пересоздаёт TypeScript-клиент Axios. Операции соединений выполняют Redux thunk в src/state/organicCompounds.ts. Вход и выход выполняются Axios напрямую. Проверка типов и сборка — `npm run build`.
 
 [Предыдущая работа — ЛР5](https://github.com/DanilkaPotapov/organic-compounds-frontend/tree/lab5-organic-compounds)
+
+[Диаграммы StarUML и Draw.io](design)
