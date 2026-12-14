@@ -31,6 +31,7 @@ export default function ChemistLogin() {
       setBusy(false);
     }
   }
+  if (import.meta.env.MODE === "pages") return <main className="lab-form"><h1>Вход</h1><p>Публичный каталог доступен в режиме гостя. Вход для публикации доступен в локальной сети лаборатории.</p></main>;
   return (
     <main className="lab-form">
       <h1>Вход</h1>

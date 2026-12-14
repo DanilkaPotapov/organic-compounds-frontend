@@ -47,6 +47,7 @@ function offline(err: unknown) {
 export const listOrganicCompounds = createAsyncThunk(
   "compounds/list",
   async ({ filter, guest }: { filter: string; guest: boolean }) => {
+    if (import.meta.env.MODE === "pages") return { items: filterOrganicCompounds(filter), mock: true };
     try {
       const { data } = await api.organicCompoundsControllerList(
         filter ? { carbonCount: Number(filter) } : {},
@@ -69,6 +70,12 @@ export const readOrganicFeed = createAsyncThunk(
     next?: boolean;
     guest: boolean;
   }) => {
+    function localFeed() {
+      const item = id && next ? nextOrganicCompound(Number(id)) : getOrganicCompound(id);
+      if (!item) throw new Error("Соединение не найдено");
+      return { item, mock: true };
+    }
+    if (import.meta.env.MODE === "pages") return localFeed();
     try {
       const response = id
         ? await api.organicCompoundsControllerFeedById(id, {
@@ -78,10 +85,7 @@ export const readOrganicFeed = createAsyncThunk(
       return { item: card(response.data), mock: false };
     } catch (err) {
       if (!guest || !offline(err)) throw err;
-      const item =
-        id && next ? nextOrganicCompound(Number(id)) : getOrganicCompound(id);
-      if (!item) throw new Error("Соединение не найдено");
-      return { item, mock: true };
+      return localFeed();
     }
   },
 );

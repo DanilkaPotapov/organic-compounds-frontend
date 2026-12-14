@@ -13,6 +13,14 @@ export default function AddOrganicCompound() {
     dispatch = useOrganicDispatch(),
     navigate = useNavigate();
   const [notice, setNotice] = useState("");
+  const [pickedImage, setPickedImage] = useState<File | null>(null);
+  const [previewUrl, setPreviewUrl] = useState("");
+  useEffect(() => {
+    if (!pickedImage) { setPreviewUrl(""); return; }
+    const url = URL.createObjectURL(pickedImage);
+    setPreviewUrl(url);
+    return () => URL.revokeObjectURL(url);
+  }, [pickedImage]);
   useEffect(() => {
     if (user) void dispatch(readOrganicDraft());
   }, [user, dispatch]);
@@ -111,6 +119,7 @@ export default function AddOrganicCompound() {
             ) : (
               <>
                 <h2>Новая карточка</h2>
+                {previewUrl && <img className="draft-img" src={previewUrl} alt="Выбранное изображение" />}
                 <label>
                   Название соединения
                   <input name="name" required maxLength={120} />
@@ -119,7 +128,7 @@ export default function AddOrganicCompound() {
                   Изображение
                   <input
                     type="file"
-                    name="image"
+                    name="image" onChange={event => setPickedImage(event.target.files?.[0] ?? null)}
                     accept="image/png,image/jpeg,image/webp"
                     required
                   />

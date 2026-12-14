@@ -36,7 +36,7 @@ svg {
 }
 .organic-app {
   width: 100%;
-  max-width: 430px;
+  max-width: 1152px;
   min-height: 100dvh;
   margin: auto;
   padding-bottom: calc(74px + env(safe-area-inset-bottom));
@@ -279,7 +279,7 @@ svg {
   left: 50%;
   transform: translateX(-50%);
   width: 100%;
-  max-width: 430px;
+  max-width: 1152px;
   z-index: 30;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -651,12 +651,26 @@ svg {
 .lab-form h2 {font-size:1.16rem;font-weight:700}
 .lab-form label {display:block;font-weight:600;margin:12px 0}
 .lab-form input,.lab-form textarea {display:block;width:100%;margin-top:5px;border:1px solid #aebfc6;border-radius:6px;padding:8px;font-weight:400}
-.lab-form button,.remove-compound {border:0;border-radius:5px;background:#ffcf37;color:#152733;padding:8px 14px;font-weight:700}
+.lab-form button,.remove-compound {border:0;border-radius:5px;background:var(--cyan);color:#152733;padding:8px 14px;font-weight:700}
 .lab-form button.secondary {background:#e5ecee;margin-left:6px}
 .draft-img {display:block;max-height:100px;max-width:100%}
 .lab-notice {background:#fff1cf;color:#322813;padding:10px;position:relative;z-index:6}
 .lab-wait {position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:12px;background:#ffffffd9;z-index:50}
 .offline-label {position:fixed;bottom:80px;left:50%;transform:translateX(-50%);z-index:5;background:#182c38;color:#fff;padding:3px 12px;border-radius:14px;font-size:.8rem;pointer-events:none}
 button.feed-likes {background:transparent;color:white;border:0}
-button.feed-likes[aria-pressed=true] {color:#ffd141}
-.card-remove{background:#ffcf37;border:0;border-radius:4px;padding:.3rem .8rem;font-weight:650;margin:.35rem 0}
+button.feed-likes[aria-pressed=true] {color:#00B4D8}
+.card-remove{background:var(--cyan);border:0;border-radius:4px;padding:.3rem .8rem;font-weight:650;margin:.35rem 0}
+
+.lab-form { max-width: 660px; margin: auto; }
+.lab-form h2 { background: #193544; color: white; padding: 10px 14px; }
+.feed-screen { min-height: 480px; }
+.feed-video { object-fit: contain; }
+@media (min-width: 660px) {
+  .compound-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .grid-page { padding-inline: 24px; }
+  .feed-copy { left: 32px; max-width: 35rem; }
+}
+@media (min-width: 1000px) {
+  .compound-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .grid-page { padding-inline: 32px; }
+}

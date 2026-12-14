@@ -11,7 +11,10 @@
     "dev": "vite --host localhost --port 5176",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 0.0.0.0 --port 4175",
-    "generate:api": "swagger-typescript-api generate -p organic-compounds.openapi.json -o src/api -n OrganicApi.ts --axios"
+    "generate:api": "swagger-typescript-api generate -p organic-compounds.openapi.json -o src/api -n OrganicApi.ts --axios",
+    "lan": "vite --mode lan",
+    "build:pages": "tsc --noEmit && vite build --mode pages",
+    "cert": "bash scripts/https.sh"
   },
   "dependencies": {
     "@reduxjs/toolkit": "^2.16.0",
@@ -24,11 +27,13 @@
     "react-router-dom": "6.30.6"
   },
   "devDependencies": {
+    "@types/node": "^22.20.8",
     "@types/react": "18.3.12",
     "@types/react-dom": "18.3.1",
     "@vitejs/plugin-react": "4.7.0",
     "swagger-typescript-api": "^13.15.0",
     "typescript": "5.7.2",
-    "vite": "6.4.5"
+    "vite": "6.4.5",
+    "vite-plugin-pwa": "^2.0.0"
   }
 }

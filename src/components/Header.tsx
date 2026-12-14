@@ -30,7 +30,7 @@ export default function Header({ overlay = false }: Props) {
       {open && (
         <section className="settings-panel" aria-label="Настройки просмотра">
           <strong>{user?.name ?? "Режим гостя"}</strong>
-          <p>Органические соединения · ЛР6</p>
+          <p>Органические соединения</p>
           <p>
             {mock
               ? "Локальная коллекция"
