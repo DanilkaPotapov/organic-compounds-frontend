@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/organic-compounds-frontend/sw.js', { scope: '/organic-compounds-frontend/' })})}
