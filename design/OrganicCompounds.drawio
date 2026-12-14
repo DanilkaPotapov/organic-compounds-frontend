@@ -1099,170 +1099,170 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="5" vertex="1" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;" value="">
-          <mxGeometry as="geometry" x="565" y="15" width="220" height="51" />
+          <mxGeometry as="geometry" x="544" y="15" width="210" height="51" />
         </mxCell>
         <mxCell id="6" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=center;fontSize=21;fontStyle=1;fontColor=#111111;" value="organic_compounds">
-          <mxGeometry as="geometry" x="569.0" y="26" width="212" height="26.939999999999998" />
+          <mxGeometry as="geometry" x="548.0" y="26" width="202" height="26.939999999999998" />
         </mxCell>
         <mxCell id="7" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=none;endFill=0;dashed=1;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="675.0" y="66" as="sourcePoint" />
-            <mxPoint x="675.0" y="770" as="targetPoint" />
+            <mxPoint x="649.0" y="66" as="sourcePoint" />
+            <mxPoint x="649.0" y="770" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="8" vertex="1" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;" value="">
-          <mxGeometry as="geometry" x="788" y="15" width="54" height="51" />
+          <mxGeometry as="geometry" x="778" y="15" width="68" height="51" />
         </mxCell>
         <mxCell id="9" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=center;fontSize=21;fontStyle=1;fontColor=#111111;" value="users">
-          <mxGeometry as="geometry" x="792.0" y="26" width="46" height="26.939999999999998" />
+          <mxGeometry as="geometry" x="782.0" y="26" width="60" height="26.939999999999998" />
         </mxCell>
         <mxCell id="10" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=none;endFill=0;dashed=1;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="815.0" y="66" as="sourcePoint" />
-            <mxPoint x="815.0" y="770" as="targetPoint" />
+            <mxPoint x="812.0" y="66" as="sourcePoint" />
+            <mxPoint x="812.0" y="770" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="11" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=left;fontSize=20;fontStyle=0;fontColor=#111111;" value="POST /api/users/auth (email, password)">
-          <mxGeometry as="geometry" x="109" y="99" width="705" height="25.799999999999997" />
+          <mxGeometry as="geometry" x="109" y="99" width="702" height="25.799999999999997" />
         </mxCell>
         <mxCell id="12" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;dashed=0;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="89" y="128" as="sourcePoint" />
-            <mxPoint x="815" y="128" as="targetPoint" />
+            <mxPoint x="812" y="128" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="13" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=left;fontSize=19;fontStyle=0;fontColor=#111111;" value="200 · User, Set-Cookie">
-          <mxGeometry as="geometry" x="109" y="138" width="705" height="24.659999999999997" />
+          <mxGeometry as="geometry" x="109" y="138" width="702" height="24.659999999999997" />
         </mxCell>
         <mxCell id="14" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=open;endFill=0;dashed=1;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="815" y="166" as="sourcePoint" />
+            <mxPoint x="812" y="166" as="sourcePoint" />
             <mxPoint x="89" y="166" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="15" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=left;fontSize=20;fontStyle=0;fontColor=#111111;" value="GET /api/organic_compounds?carbonCount=2">
-          <mxGeometry as="geometry" x="109" y="186" width="565" height="25.799999999999997" />
+          <mxGeometry as="geometry" x="109" y="186" width="539" height="25.799999999999997" />
         </mxCell>
         <mxCell id="16" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;dashed=0;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="89" y="215" as="sourcePoint" />
-            <mxPoint x="675" y="215" as="targetPoint" />
+            <mxPoint x="649" y="215" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="17" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=left;fontSize=19;fontStyle=0;fontColor=#111111;" value="200 · Compound[]">
-          <mxGeometry as="geometry" x="109" y="225" width="565" height="24.659999999999997" />
+          <mxGeometry as="geometry" x="109" y="225" width="539" height="24.659999999999997" />
         </mxCell>
         <mxCell id="18" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=open;endFill=0;dashed=1;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="675" y="253" as="sourcePoint" />
+            <mxPoint x="649" y="253" as="sourcePoint" />
             <mxPoint x="89" y="253" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="19" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=left;fontSize=20;fontStyle=0;fontColor=#111111;" value="POST /api/organic_compounds (name, image, video)">
-          <mxGeometry as="geometry" x="109" y="273" width="565" height="25.799999999999997" />
+          <mxGeometry as="geometry" x="109" y="273" width="539" height="25.799999999999997" />
         </mxCell>
         <mxCell id="20" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;dashed=0;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="89" y="302" as="sourcePoint" />
-            <mxPoint x="675" y="302" as="targetPoint" />
+            <mxPoint x="649" y="302" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="21" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=left;fontSize=19;fontStyle=0;fontColor=#111111;" value="201 · id черновика">
-          <mxGeometry as="geometry" x="109" y="312" width="565" height="24.659999999999997" />
+          <mxGeometry as="geometry" x="109" y="312" width="539" height="24.659999999999997" />
         </mxCell>
         <mxCell id="22" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=open;endFill=0;dashed=1;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="675" y="340" as="sourcePoint" />
+            <mxPoint x="649" y="340" as="sourcePoint" />
             <mxPoint x="89" y="340" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="23" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=left;fontSize=20;fontStyle=0;fontColor=#111111;" value="GET /api/organic_compounds/draft">
-          <mxGeometry as="geometry" x="109" y="360" width="565" height="25.799999999999997" />
+          <mxGeometry as="geometry" x="109" y="360" width="539" height="25.799999999999997" />
         </mxCell>
         <mxCell id="24" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;dashed=0;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="89" y="389" as="sourcePoint" />
-            <mxPoint x="675" y="389" as="targetPoint" />
+            <mxPoint x="649" y="389" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="25" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=left;fontSize=19;fontStyle=0;fontColor=#111111;" value="200 · Compound">
-          <mxGeometry as="geometry" x="109" y="399" width="565" height="24.659999999999997" />
+          <mxGeometry as="geometry" x="109" y="399" width="539" height="24.659999999999997" />
         </mxCell>
         <mxCell id="26" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=open;endFill=0;dashed=1;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="675" y="427" as="sourcePoint" />
+            <mxPoint x="649" y="427" as="sourcePoint" />
             <mxPoint x="89" y="427" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="27" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=left;fontSize=20;fontStyle=0;fontColor=#111111;" value="PUT /api/organic_compounds/{id}/publish (описание, C, H)">
-          <mxGeometry as="geometry" x="109" y="447" width="565" height="25.799999999999997" />
+          <mxGeometry as="geometry" x="109" y="447" width="539" height="25.799999999999997" />
         </mxCell>
         <mxCell id="28" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;dashed=0;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="89" y="476" as="sourcePoint" />
-            <mxPoint x="675" y="476" as="targetPoint" />
+            <mxPoint x="649" y="476" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="29" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=left;fontSize=19;fontStyle=0;fontColor=#111111;" value="200 · Compound">
-          <mxGeometry as="geometry" x="109" y="486" width="565" height="24.659999999999997" />
+          <mxGeometry as="geometry" x="109" y="486" width="539" height="24.659999999999997" />
         </mxCell>
         <mxCell id="30" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=open;endFill=0;dashed=1;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="675" y="514" as="sourcePoint" />
+            <mxPoint x="649" y="514" as="sourcePoint" />
             <mxPoint x="89" y="514" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="31" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=left;fontSize=20;fontStyle=0;fontColor=#111111;" value="GET /api/organic_compounds/feed">
-          <mxGeometry as="geometry" x="109" y="534" width="565" height="25.799999999999997" />
+          <mxGeometry as="geometry" x="109" y="534" width="539" height="25.799999999999997" />
         </mxCell>
         <mxCell id="32" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;dashed=0;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="89" y="563" as="sourcePoint" />
-            <mxPoint x="675" y="563" as="targetPoint" />
+            <mxPoint x="649" y="563" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="33" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=left;fontSize=19;fontStyle=0;fontColor=#111111;" value="200 · первая карточка">
-          <mxGeometry as="geometry" x="109" y="573" width="565" height="24.659999999999997" />
+          <mxGeometry as="geometry" x="109" y="573" width="539" height="24.659999999999997" />
         </mxCell>
         <mxCell id="34" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=open;endFill=0;dashed=1;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="675" y="601" as="sourcePoint" />
+            <mxPoint x="649" y="601" as="sourcePoint" />
             <mxPoint x="89" y="601" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="35" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=left;fontSize=20;fontStyle=0;fontColor=#111111;" value="GET /api/organic_compounds/feed/{id}?next=true">
-          <mxGeometry as="geometry" x="109" y="621" width="565" height="25.799999999999997" />
+          <mxGeometry as="geometry" x="109" y="621" width="539" height="25.799999999999997" />
         </mxCell>
         <mxCell id="36" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;dashed=0;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="89" y="650" as="sourcePoint" />
-            <mxPoint x="675" y="650" as="targetPoint" />
+            <mxPoint x="649" y="650" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="37" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=left;fontSize=19;fontStyle=0;fontColor=#111111;" value="200 · следующая карточка">
-          <mxGeometry as="geometry" x="109" y="660" width="565" height="24.659999999999997" />
+          <mxGeometry as="geometry" x="109" y="660" width="539" height="24.659999999999997" />
         </mxCell>
         <mxCell id="38" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=open;endFill=0;dashed=1;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="675" y="688" as="sourcePoint" />
+            <mxPoint x="649" y="688" as="sourcePoint" />
             <mxPoint x="89" y="688" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="39" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=left;fontSize=20;fontStyle=0;fontColor=#111111;" value="POST /api/organic_compounds/{id}/like (value=1)">
-          <mxGeometry as="geometry" x="109" y="708" width="565" height="25.799999999999997" />
+          <mxGeometry as="geometry" x="109" y="708" width="539" height="25.799999999999997" />
         </mxCell>
         <mxCell id="40" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;dashed=0;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="89" y="737" as="sourcePoint" />
-            <mxPoint x="675" y="737" as="targetPoint" />
+            <mxPoint x="649" y="737" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="41" vertex="1" parent="1" style="text;html=0;fillColor=none;strokeColor=none;verticalAlign=middle;whiteSpace=wrap;spacing=0;align=left;fontSize=19;fontStyle=0;fontColor=#111111;" value="200 · Compound, isLiked=1">
-          <mxGeometry as="geometry" x="109" y="747" width="565" height="24.659999999999997" />
+          <mxGeometry as="geometry" x="109" y="747" width="539" height="24.659999999999997" />
         </mxCell>
         <mxCell id="42" edge="1" parent="1" style="edgeStyle=none;rounded=0;endArrow=open;endFill=0;dashed=1;html=0;strokeColor=#111111;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="675" y="775" as="sourcePoint" />
+            <mxPoint x="649" y="775" as="sourcePoint" />
             <mxPoint x="89" y="775" as="targetPoint" />
           </mxGeometry>
         </mxCell>
